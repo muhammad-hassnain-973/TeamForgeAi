@@ -1,11 +1,4 @@
-<<<<<<< HEAD
 # TeamForge AI
-
-> **Repository for judges:** `https://github.com/<your-github-username>/TeamForgeAI`  
-> Replace this placeholder with the public repository URL before submitting to Devpost. If the repository is private, share it with `testing@devpost.com` and `build-week-event@openai.com`.
-
-
-
 ## The problem
 
 Hackathon teams often lose critical early hours deciding what to build, how to divide the work, and how to explain the final project. TeamForge AI turns those unstructured decisions into usable, structured outputs that move a project forward.
@@ -51,8 +44,6 @@ The three AI workflows use OpenAI's **Responses API** with Pydantic-backed struc
 | Task Planner | Actionable tasks, estimates, skill tags, priorities |
 | Pitch Coach | Devpost Markdown and slide-outline JSON; individual slide revisions |
 
-Set `OPENAI_MODEL=gpt-5.6` (or the exact event-approved GPT-5.6 model identifier) in `backend/.env` for the submitted deployment. The model is configured through an environment variable, never hard-coded or exposed to the frontend.
-
 ### Codex
 
 Codex accelerated the development workflow by helping the team:
@@ -63,7 +54,6 @@ Codex accelerated the development workflow by helping the team:
 - Build and verify the Kanban board, marketing landing page, loading/error states, and deterministic demo fallback.
 - Run backend compilation/tests and production frontend builds after each major phase.
 
-Key product decisions remained explicit and reviewable: no microservices, no real-time WebSockets, no teammate-matching workflow, no third-party AI provider, and no raw AI JSON shown to users.
 
 ## Run locally
 
@@ -151,10 +141,3 @@ docs/                  Product requirements, architecture, phases, and rules
 - `.env` files, secrets, virtual environments, and `node_modules` must not be committed.
 - The MVP intentionally excludes real-time collaboration, OAuth, billing, GitHub integrations, and other out-of-scope features.
 
-## License
-
-Add a license file before making the repository public (for example, the MIT License).
-=======
-# TeamForgeAi
-TeamForge AI is a hackathon project-planning co-pilot. It takes a project lead from a short project brief to a practical architecture, a build-ready task board, and a judge-ready pitch—without turning the experience into a generic chatbot.
->>>>>>> 5ecd42f9d4f609a7e434069c1b13900840ff11a7
