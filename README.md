@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TeamForge AI
 
 > **Repository for judges:** `https://github.com/<your-github-username>/TeamForgeAI`  
@@ -153,3 +154,7 @@ docs/                  Product requirements, architecture, phases, and rules
 ## License
 
 Add a license file before making the repository public (for example, the MIT License).
+=======
+# TeamForgeAi
+TeamForge AI is a hackathon project-planning co-pilot. It takes a project lead from a short project brief to a practical architecture, a build-ready task board, and a judge-ready pitch—without turning the experience into a generic chatbot.
+>>>>>>> 5ecd42f9d4f609a7e434069c1b13900840ff11a7
